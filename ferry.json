@@ -1,0 +1,33 @@
+{
+  "ports": "yajra/laravel-datatables-oracle",
+  "parity": "partial",
+  "missing": [
+    "Regular-expression column search on query and Eloquent engines",
+    "Relationship columns on the Eloquent engine (automatic joins through relations)",
+    "Blade and view templates as column content",
+    "formatColumn and Formatter",
+    "orderColumn and orderColumns with raw SQL and bindings",
+    "orderByNullsLast and the nulls_last_sql setting",
+    "limit callback",
+    "editOnlySelectedColumns",
+    "makeHidden and makeVisible",
+    "ignoreGetters",
+    "processWith",
+    "SearchPanes",
+    "ColumnControl search",
+    "Laravel Scout search (Algolia, Meilisearch)",
+    "withQuery (extra data from the filtered query)",
+    "with() with an array",
+    "Query log in debug output",
+    "Paginator engine",
+    "API resource engine",
+    "Fractal transformers",
+    "setLogger",
+    "Custom engines and builders settings",
+    "Macros",
+    "callback setting and toJsonScript HTML-builder helper",
+    "filter and order callbacks on the collection engine",
+    "Complex count queries (union, having, distinct, group by), keepSelectBindings and ignoreSelectInCountQuery",
+    "Translated error messages"
+  ]
+}
